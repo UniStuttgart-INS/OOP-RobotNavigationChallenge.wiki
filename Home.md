@@ -8,8 +8,7 @@ An overview of the important classes is depicted in the UML diagram below. An in
 - Please change all occurrences of `TEAMNAME` (foldername and in codefiles) to your chosen teamname. 
 - Please only edit/add files in the folder `/src/TEAMNAME` respective the namespace `oop::TEAMNAME`. 
 
-<img src="https://user-images.githubusercontent.com/20948931/168556739-4d771fa3-6a8c-47f2-a98c-0be070f0ba0b.png" alt="Overview of the important classes" width="800" height=auto/>
-
+<img src="https://user-images.githubusercontent.com/20948931/168562102-4082fdbb-1061-4118-beaf-039ca609e3ce.png" alt="Overview of the important classes" width="800" height=auto/>
 
 
 
