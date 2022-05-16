@@ -1,6 +1,6 @@
 An overview of the important classes is depicted in the UML diagram below. An introduction to UML class diagrams can be found e.g. [here](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/).
 
-- Outlined are the classes that have you have direct contact with and the classes they are inheriting from.
+- Outlined are the classes you have direct contact with and the classes they are inheriting from.
 - In the top part of the class are the attributes ("member variables") the lower part shows the methods of the class ("member functions").
 - The arrows can be read "is a child of" or "extends" and outline the inheritance of classes.
 - Methods shown in *italic* are *pure virtual*.
@@ -8,11 +8,9 @@ An overview of the important classes is depicted in the UML diagram below. An in
 - Please change all occurrences of `TEAMNAME` (foldername and in codefiles) to your chosen teamname. 
 - Please only edit/add files in the folder `/src/TEAMNAME` respective the namespace `oop::TEAMNAME`. 
 
-<img src="https://user-images.githubusercontent.com/20948931/168562102-4082fdbb-1061-4118-beaf-039ca609e3ce.png" alt="Overview of the important classes" width="800" height=auto/>
-
-
+<img src="https://github.com/UniStuttgart-INS/OOP-RobotNavigationChallenge/wiki/auxiliary/ClassesOverview.drawio.png" alt="Overview of the important classes" width="800" height=auto/>
 
 ***
 Note:
 
-The diagram has been generated using [diagrams.net](https://www.diagrams.net/). Available is e.g. an [online editor](https://app.diagrams.net/), a [desktop application](http://get.diagrams.net/) and a [VSCode extension](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio).
+You can edit/extend the UML diagram to your needs using [diagrams.net](https://www.diagrams.net/). Available is e.g. an [online editor](https://app.diagrams.net/), a [desktop application](http://get.diagrams.net/) and a [VSCode extension](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio).
